@@ -1,0 +1,21 @@
+# Secrets and local config — never commit
+config.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*token*.json
+oauth*.json
+
+# Local/demo databases and runtime data
+storage/*.sqlite
+storage/*.sqlite-*
+storage/*.db
+*.log
+
+# Dependencies / tooling
+vendor/
+node_modules/
+.DS_Store
